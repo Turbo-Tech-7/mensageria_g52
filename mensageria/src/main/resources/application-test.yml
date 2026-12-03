@@ -1,0 +1,20 @@
+spring:
+  mail:
+    host: localhost
+    port: 1025
+    username: test
+    password: test
+    test-connection: false
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+  rabbitmq:
+    listener:
+      simple:
+        auto-startup: false
+      direct:
+        auto-startup: false
