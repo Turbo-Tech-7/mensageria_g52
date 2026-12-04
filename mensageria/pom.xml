@@ -14,7 +14,7 @@
 
     <groupId>com</groupId>
     <artifactId>mensageira</artifactId>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
 
     <name>Mensageria</name>
     <description>Microsserviço de mensageria com RabbitMQ e SMTP</description>
